@@ -1,0 +1,3 @@
+ communityPage.page is the main Visualforce page for the core requirements. We also use CaseCreation_page.page for service cloud, and Popup.page for account editing. 
+
+CommunityController.cls is the main custom controller. Standard account controller is used for the popup window, and CaseManagement_CX.cls is the custom controller for CaseCreation_page.page. DeliveredPackages_Wrapper.cls and UndeliveredPackages_Wrapper.cls are use as wrapper classes. 
